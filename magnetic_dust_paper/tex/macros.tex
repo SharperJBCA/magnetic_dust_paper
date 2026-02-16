@@ -1,0 +1,130 @@
+% --- Text / abbreviations ---
+\newcommand{\eg}{e.g.\ }
+\newcommand{\ie}{i.e.\ }
+\newcommand{\etc}{etc.\ }
+\newcommand{\etal}{et al.\ }
+\newcommand{\cf}{cf.\ }
+\newcommand{\vs}{vs.\ }
+
+% --- Acronym convenience wrappers ---
+% \Ac{key}  -> capitalised long (short) on first use, short thereafter
+% \ac{key}  -> normal casing
+% \acs{key} -> short form only
+% \acl{key} -> long form only
+\renewcommand{\Ac}[1]{\Acro{#1}} 
+\newcommand{\acshort}[1]{\acs{#1}}
+\newcommand{\aclong}[1]{\acl{#1}}
+
+% ------------------------------------------------------------
+% Acronyms
+% ------------------------------------------------------------
+% Experiments / missions / surveys
+\DeclareAcronym{planck}{short=\textit{Planck}, long=\textit{Planck} satellite}
+\DeclareAcronym{wmap}{short=\textit{WMAP}, long=\textit{Wilkinson Microwave Anisotropy Probe}}
+\DeclareAcronym{litebird}{short=\textit{LiteBIRD}, long=\textit{LiteBIRD}}
+\DeclareAcronym{cbass}{short=C-BASS, long=C-Band All-Sky Survey}
+\DeclareAcronym{spass}{short=S-PASS, long=S-Band Polarization All Sky Survey}
+\DeclareAcronym{cosmoglobe}{short=Cosmoglobe, long=Cosmoglobe}
+
+% Common astrophysical components / jargon (optional but useful)
+\DeclareAcronym{mde}{short=MDE, long=magnetic dust emission}
+\DeclareAcronym{ism}{short=ISM, long=interstellar medium}
+\DeclareAcronym{ame}{short=AME, long=anomalous microwave emission}
+\DeclareAcronym{cmb}{short=CMB, long=cosmic microwave background}
+\DeclareAcronym{sed}{short=SED, long=spectral energy distribution}
+\DeclareAcronym{snr}{short=S/N, long=signal-to-noise ratio}
+\DeclareAcronym{ml}{short=ML, long=maximum likelihood}
+\DeclareAcronym{mcmc}{short=MCMC, long=Markov chain Monte Carlo}
+
+% Handy "paper standard" terms you may or may not want:
+\DeclareAcronym{fwhm}{short=FWHM, long=full width at half maximum}
+
+
+% --- Maths typography helpers ---
+\newcommand{\dd}{\mathrm{d}}
+\newcommand{\ee}{\mathrm{e}}
+\newcommand{\ii}{\mathrm{i}}
+
+\newcommand{\vect}[1]{\boldsymbol{#1}}
+\newcommand{\mat}[1]{\mathbf{#1}}
+
+\newcommand{\abs}[1]{\left|#1\right|}
+\newcommand{\norm}[1]{\left\lVert#1\right\rVert}
+\newcommand{\avg}[1]{\left\langle#1\right\rangle}
+
+\newcommand{\paren}[1]{\left(#1\right)}
+\newcommand{\bracket}[1]{\left[#1\right]}
+\newcommand{\bracec}[1]{\left\{#1\right\}}
+
+% --- Common physical symbols ---
+\newcommand{\nuobs}{\nu}
+\newcommand{\omegaobs}{\omega}
+\newcommand{\Tb}{T_{\mathrm{b}}}
+\newcommand{\Tcmb}{T_{\mathrm{CMB}}}
+
+\newcommand{\I}{I}
+\newcommand{\Q}{Q}
+\newcommand{\U}{U}
+\newcommand{\V}{V}
+\newcommand{\IQU}{\ensuremath{(\I,\Q,\U)}}
+
+\newcommand{\Ppol}{P}
+\newcommand{\pfrac}{p}
+\newcommand{\pzero}{p_{0}}
+\newcommand{\psiang}{\psi}
+
+\newcommand{\betaS}{\beta_{\mathrm{s}}}
+\newcommand{\betaD}{\beta_{\mathrm{d}}}
+\newcommand{\betaMD}{\beta_{\mathrm{md}}}
+
+\newcommand{\Ttd}{T_\mathrm{td}}
+\newcommand{\Atd}{A_\mathrm{td}}
+\newcommand{\Td}{T_\mathrm{d}}
+
+\newcommand{\Ts}{T_\mathrm{s}}
+\newcommand{\As}{A_\mathrm{s}}
+
+
+% --- Magnetic dust emission specific ---
+\newcommand{\pmd}{p_{\mathrm{md}}}
+\newcommand{\Imd}{I_{\mathrm{md}}}
+\newcommand{\Qmd}{Q_{\mathrm{md}}}
+\newcommand{\Umd}{U_{\mathrm{md}}}
+\newcommand{\Amd}{A_{\mathrm{md}}}
+\newcommand{\Tmd}{T_{\mathrm{md}}}
+
+\newcommand{\chiz}{\chi_{0}}
+\newcommand{\omegaz}{\omega_{0}}
+\newcommand{\taurel}{\tau}
+\newcommand{\chiw}{\chi(\omega)}
+\newcommand{\chire}{\Re\!\chi}
+\newcommand{\chiim}{\Im\!\chi}
+
+% Grain geometry / demagnetisation factors
+\newcommand{\Ldem}{L}
+\newcommand{\Lone}{L_{1}}
+\newcommand{\Ltwo}{L_{2}}
+\newcommand{\Lthree}{L_{3}}
+
+% --- Sky / map notation ---
+\newcommand{\nhat}{\hat{\vect{n}}}
+\newcommand{\Cl}[1]{C_{\ell}^{#1}}
+\newcommand{\Dl}[1]{D_{\ell}^{#1}}
+\newcommand{\alm}[1]{a_{\ell m}^{#1}}
+
+\newcommand{\TT}{TT}
+\newcommand{\EE}{EE}
+\newcommand{\BB}{BB}
+\newcommand{\TE}{TE}
+\newcommand{\TB}{TB}
+\newcommand{\EB}{EB}
+
+
+% --- Common reference frequencies ---
+\newcommand{\nuPlanck}{\SI{353}{\giga\hertz}}
+\newcommand{\nuCBASS}{\SI{4.76}{\giga\hertz}}
+\newcommand{\nuSPASS}{\SI{2.3}{\giga\hertz}}
+
+% --- Likelihood / stats conveniences ---
+\newcommand{\chisq}{\ensuremath{\chi^{2}}}
+\newcommand{\lnL}{\ensuremath{\ln \mathcal{L}}}
